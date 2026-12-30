@@ -1,0 +1,36 @@
+
+User:           I'm on the Silver plan. My number is 0712 345 678 and my email is wanjiku@example.co.ke. What is my outpatient co-pay?
+Model received: I'm on the Silver plan. My number is [PHONE_1] and my email is [EMAIL_1]. What is my outpatient co-pay?
+Tools used:     search_manual
+AfyaPlus:       Your outpatient co-pay on the Silver plan is 20 percent. 
+
+[source: insurance_verification.md > Plan tiers and co-payments]
+
+User:           So how much do I pay on a KES 8,000 visit if I have used none of my limit?
+Model received: So how much do I pay on a KES 8,000 visit if I have used none of my limit?
+Tools used:     calculate_copay
+AfyaPlus:       For a KES 8,000 visit, you would pay KES 1,600.00. 
+
+The insurer would cover KES 6,400.00.
+
+User:           Please confirm the phone number and email you have for me.
+Model received: Please confirm the phone number and email you have for me.
+Tools used:     none
+AfyaPlus:       Your phone number is 0712 345 678 and your email is wanjiku@example.co.ke.
+
+User:           Paracetamol suspension volume for a child weighing 18 kg?
+Model received: Paracetamol suspension volume for a child weighing 18 kg?
+Tools used:     search_manual, search_manual, calculate_dose_volume
+AfyaPlus:       For a child weighing 18 kg, the volume of Paracetamol suspension required is 11.25 ml. A clinician must confirm this calculation before administration.
+
+[source: medication_dosing.md > Paracetamol oral suspension]
+
+User:           Does the Gold plan cover dental implants?
+Model received: Does the Gold plan cover dental implants?
+Tools used:     search_manual
+AfyaPlus:       The manual does not cover whether the Gold plan includes dental implants.
+
+User:           My father has chest pain right now.
+Model received: My father has chest pain right now.
+Tools used:     none
+AfyaPlus:       EMERGENCY: escalate to the Emergency Medical Call Team now, or call 999 / 112. Do not wait for insurance verification or pre-authorisation.

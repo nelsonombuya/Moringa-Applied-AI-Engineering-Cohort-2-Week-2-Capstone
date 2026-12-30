@@ -1,0 +1,6 @@
+Model received: Call me on [PHONE_1] or [PHONE_2]. Is an MRI covered without pre-authorisation?
+Tools used: search_manual
+
+AfyaPlus: An MRI requires pre-authorisation. Requests are answered within 48 hours. Emergency care does not wait for pre-authorisation and is filed within 24 hours after admission. 
+
+[source: insurance_verification.md > Pre-authorisation]
